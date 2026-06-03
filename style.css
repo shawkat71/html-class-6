@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body{
+    background-color: #F2F4F8;
+}
+
+
+.cardbody{
+    background-color: rgb(255, 255, 255);
+    width: 250px;
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%,-50%);
+    box-shadow: 2px 2px 25px;
+    border-radius: 5px;
+}
+
+.cardbody .heading span{
+    background-color: blueviolet;
+    color: rgb(254, 254, 255);
+    border-radius: 0px 25px 25px 0px;
+    font-size: 12px;
+    padding: 3px 10px;
+    display: inline-block;
+    position: absolute;
+    top:  2%;
+    left: 0;
+}
+
+.cardbody .image{
+    text-align: center;
+    padding-top: 20px;
+
+}
+
+.cardbody .content{
+    border-top: 1px solid #e31aae;
+    padding: 15px;
+}
+
+.cardbody .content a{
+    text-decoration: none;
+}
+
+.cardbody .content a:hover{
+    color: rgb(182, 128, 19);
+    text-decoration: underline;
+}
+
+.cardbody .price{
+   padding-top: 15%;
+}
+
+.cardbody .price span{
+    
+    font-size: 17px;
+    font-weight: bold;
+    color: orange;
+}
+
+.cardbody .price span:hover{
+    color: rgb(250, 26, 10);
+}
+
+.cardbody .price del{
+    
+    font-size: 12px;
+   
+}
+
+
+.cardbody .price del:hover{
+    color: rgb(70, 4, 240);
+}
